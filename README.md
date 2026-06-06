@@ -67,54 +67,23 @@
 
 ## 🏗️ Current Projects
 
-### 🚀 Clouma — Managed AI Agent Runtime
+<a href="https://github.com/anasrudin/clouma">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=anasrudin&repo=clouma&theme=tokyonight&show_owner=false" />
+</a>
 
-Describe what you want in natural language → Clouma compiles it into an agent spec, spins up an isolated runtime, and streams execution in realtime. Console UI with YAML editor and live stream viewer.
+<a href="https://github.com/anasrudin/StateLayer">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=anasrudin&repo=StateLayer&theme=tokyonight&show_owner=false" />
+</a>
+<a href="https://github.com/anasrudin/helix-automation">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=anasrudin&repo=helix-automation&theme=tokyonight&show_owner=false" />
+</a>
 
-`Python` `Go` `Kubernetes` `MCP` `Claude` `Streaming`
-
-<table>
-  <tr>
-    <td valign="top" width="50%">
-
-### 🔍 StateLayer
-
-Stateful execution layer for AI agents. Record, replay, fork, and inspect every step — prompts, tool calls, costs. DevTools-style UI for agents.
-
-`AI Infra` `Observability` `DevTools`
-
-</td>
-    <td valign="top" width="50%">
-
-### ⚡ Helix Automation
-
-AI content that runs itself. Automated content creation and distribution pipelines with AI orchestration.
-
-`AI` `Automation` `Pipelines`
-
-</td>
-  </tr>
-  <tr>
-    <td valign="top" width="50%">
-
-### 🌌 Aura Flow
-
-Private cinematic studio OS powered by an 8-agent council (Rust + Node + Python). Manages lore consistency, automated video rendering, and full production pipeline orchestration.
-
-`Rust` `Multi-Agent` `ComfyUI` `Obsidian`
-
-</td>
-    <td valign="top" width="50%">
-
-### 📊 Azimuth
-
-Python-based IDX daily screener and Streamlit dashboard. Produces deterministic buy/no-trade recommendations from GOAPI IDX historical data with local caching.
-
-`Python` `Streamlit` `IDX` `Quant`
-
-</td>
-  </tr>
-</table>
+<a href="https://github.com/anasrudin/aura-flow">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=anasrudin&repo=aura-flow&theme=tokyonight&show_owner=false" />
+</a>
+<a href="https://github.com/anasrudin/azimuth">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=anasrudin&repo=azimuth&theme=tokyonight&show_owner=false" />
+</a>
 
 ---
 
