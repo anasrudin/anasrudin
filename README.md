@@ -18,72 +18,41 @@
 
 ## 🚀 What I Do
 
-<table>
-  <tr>
-    <td valign="top" width="50%">
+🤖 **AI & Agent Systems**
+&nbsp;&nbsp;Managed AI Agents · Multi-Agent Workflows · RAG & LLM Applications · MCP Integrations · Automation Pipelines
 
-**🤖 AI & Agent Systems**
-- Managed AI Agents
-- Multi-Agent Workflows
-- RAG & LLM Applications
-- MCP Integrations
-- Automation Pipelines
+☁️ **Cloud & Platform**
+&nbsp;&nbsp;Kubernetes Platforms · Developer Portals (IDP) · CI/CD Systems · Infrastructure as Code · Cloud Native Apps
 
-</td>
-    <td valign="top" width="50%">
+⚙️ **Automation**
+&nbsp;&nbsp;Browser Automation · AI-powered Workflows · Lead Generation Pipelines · Business Process Automation
 
-**☁️ Cloud & Platform**
-- Kubernetes Platforms
-- Developer Portals (IDP)
-- CI/CD Systems
-- Infrastructure as Code
-- Cloud Native Apps
-
-</td>
-  </tr>
-  <tr>
-    <td valign="top" width="50%">
-
-**⚙️ Automation**
-- Browser Automation
-- AI-powered Workflows
-- Lead Generation Pipelines
-- Business Process Automation
-
-</td>
-    <td valign="top" width="50%">
-
-**🌐 IoT Solutions**
-- Device Management
-- Edge Computing
-- Telemetry Systems
-- Cloud-connected Devices
-
-</td>
-  </tr>
-</table>
+🌐 **IoT Solutions**
+&nbsp;&nbsp;Device Management · Edge Computing · Telemetry Systems · Cloud-connected Devices
 
 ---
 
 ## 🏗️ Current Projects
 
-<a href="https://github.com/anasrudin/clouma">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=anasrudin&repo=clouma&theme=tokyonight&show_owner=false" />
-</a>
+**🚀 [Clouma](https://github.com/anasrudin/clouma) — Managed AI Agent Runtime**
+> Describe what you want in natural language → Clouma compiles it into an agent spec, spins up an isolated runtime, and streams execution in realtime.
+> `Python` `Go` `Kubernetes` `MCP` `Claude`
 
-<a href="https://github.com/anasrudin/StateLayer">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=anasrudin&repo=StateLayer&theme=tokyonight&show_owner=false" />
-</a>
-<a href="https://github.com/anasrudin/helix-automation">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=anasrudin&repo=helix-automation&theme=tokyonight&show_owner=false" />
-</a>
+**🔍 [StateLayer](https://github.com/anasrudin/StateLayer) — AI Agent Observability**
+> Stateful execution layer for AI agents. Record, replay, fork, and inspect every step — prompts, tool calls, costs. DevTools-style UI for agents.
+> `AI Infra` `Observability` `DevTools`
 
-<a href="https://github.com/anasrudin/aura-flow">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=anasrudin&repo=aura-flow&theme=tokyonight&show_owner=false" />
-</a>
-<a href="https://github.com/anasrudin/azimuth">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=anasrudin&repo=azimuth&theme=tokyonight&show_owner=false" />
-</a>
+**⚡ [Helix Automation](https://github.com/anasrudin/helix-automation) — AI Content Automation**
+> AI content that runs itself. Automated content creation and distribution pipelines with AI orchestration.
+> `AI` `Automation` `Pipelines`
+
+**🌌 [Aura Flow](https://github.com/anasrudin/aura-flow) — Cinematic Studio OS**
+> Private cinematic studio OS powered by an 8-agent council (Rust + Node + Python). Manages lore consistency, automated video rendering, and full production pipeline orchestration.
+> `Rust` `Multi-Agent` `ComfyUI` `Obsidian`
+
+**📊 [Azimuth](https://github.com/anasrudin/azimuth) — IDX Screener**
+> Python-based IDX daily screener and Streamlit dashboard. Produces deterministic buy/no-trade recommendations from GOAPI IDX historical data.
+> `Python` `Streamlit` `IDX` `Quant`
 
 ---
 
