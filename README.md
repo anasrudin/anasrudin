@@ -29,7 +29,7 @@
 - MCP Integrations
 - Automation Pipelines
 
-    </td>
+</td>
     <td valign="top" width="50%">
 
 **☁️ Cloud & Platform**
@@ -39,7 +39,7 @@
 - Infrastructure as Code
 - Cloud Native Apps
 
-    </td>
+</td>
   </tr>
   <tr>
     <td valign="top" width="50%">
@@ -50,7 +50,7 @@
 - Lead Generation Pipelines
 - Business Process Automation
 
-    </td>
+</td>
     <td valign="top" width="50%">
 
 **🌐 IoT Solutions**
@@ -59,7 +59,7 @@
 - Telemetry Systems
 - Cloud-connected Devices
 
-    </td>
+</td>
   </tr>
 </table>
 
