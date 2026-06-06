@@ -15,3 +15,52 @@
 > that help businesses reduce costs and ship faster.
 
 ---
+
+## 🚀 What I Do
+
+<table>
+  <tr>
+    <td valign="top" width="50%">
+
+**🤖 AI & Agent Systems**
+- Managed AI Agents
+- Multi-Agent Workflows
+- RAG & LLM Applications
+- MCP Integrations
+- Automation Pipelines
+
+    </td>
+    <td valign="top" width="50%">
+
+**☁️ Cloud & Platform**
+- Kubernetes Platforms
+- Developer Portals (IDP)
+- CI/CD Systems
+- Infrastructure as Code
+- Cloud Native Apps
+
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="50%">
+
+**⚙️ Automation**
+- Browser Automation
+- AI-powered Workflows
+- Lead Generation Pipelines
+- Business Process Automation
+
+    </td>
+    <td valign="top" width="50%">
+
+**🌐 IoT Solutions**
+- Device Management
+- Edge Computing
+- Telemetry Systems
+- Cloud-connected Devices
+
+    </td>
+  </tr>
+</table>
+
+---
