@@ -158,3 +158,21 @@ Python-based IDX daily screener and Streamlit dashboard. Produces deterministic 
 ![Qdrant](https://img.shields.io/badge/Qdrant-FF4B4B?style=flat-square)
 
 ---
+
+## 💡 Philosophy
+
+> Build systems that scale.  
+> Automate repetitive work.  
+> Turn ideas into products.  
+> Ship fast and learn faster.
+
+---
+
+## 📫 Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/annas-nasrudin/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/anasrudin)
+
+<br/>
+
+![Open to consulting](https://img.shields.io/badge/Open%20to%20consulting%20%26%20collaboration-30363d?style=flat-square)
